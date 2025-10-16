@@ -13,7 +13,7 @@ int main() {
 	cout << "Выбирите функцию: (+, -, *, /, %)" << endl;
 	cin >> c;
 	if (c == '+') {
-		cout << "a - b = " << a + b;
+		cout << "a + b = " << a + b;
 	}
 	else if (c == '-') {
 		cout << "a - b = " << a - b;
